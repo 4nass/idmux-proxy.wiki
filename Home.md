@@ -14,7 +14,7 @@ encrypted browser cookie and sends only the selected session upstream.
 - [Operations](https://github.com/4nass/idmux-proxy/wiki/Operations)
 - [Security](https://github.com/4nass/idmux-proxy/wiki/Security)
 - [Development](https://github.com/4nass/idmux-proxy/wiki/Development)
-- [GitOps](https://github.com/4nass/idmux-proxy/wiki/GitOps)
+- [DevOps & Operations](https://github.com/4nass/idmux-proxy/wiki/DevOps-and-Operations)
 - [Contributing](https://github.com/4nass/idmux-proxy/wiki/Contributing)
 - [Edit the wiki](https://github.com/4nass/idmux-proxy/wiki/Editing-the-wiki)
 
